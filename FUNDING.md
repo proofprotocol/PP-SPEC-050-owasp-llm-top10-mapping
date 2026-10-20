@@ -1,7 +1,7 @@
 # Funding Disclosure
 
 Work: PP-SPEC-050: Proof of Efficacy Mapping to OWASP Top 10 for LLM Applications
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
