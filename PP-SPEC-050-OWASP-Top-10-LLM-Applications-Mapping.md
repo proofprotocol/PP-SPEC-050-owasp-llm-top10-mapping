@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | OWASP Top 10 for LLM Applications (mapped against the 2026 edition) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -98,7 +98,7 @@ External frameworks can identify **what to test**: threats, vulnerabilities, tec
 
 No external framework is required for Proof Protocol to operate. A Proof Protocol implementation MAY use the OWASP Top 10 for LLM Applications, the OWASP Top 10 for Agentic Applications, MITRE ATLAS, CSA MAESTRO, AIVSS, a proprietary threat model, another recognized framework, or no external framework at all when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -118,13 +118,13 @@ The OWASP Top 10 for LLM Applications is external work of the OWASP GenAI Securi
 
 The OWASP GenAI Security Project site (https://genai.owasp.org/llm-top-10/) states: "Unless otherwise specified, all content on the site is Creative Commons Attribution-ShareAlike v4.0 and provided without warranty of service or accuracy." The project source repository (https://github.com/GenAI-Security-Project/GenAI-LLM-Top10) names the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). CC BY-SA 4.0 is a ShareAlike license: adapted material that reproduces or modifies OWASP text would have to be distributed under CC BY-SA 4.0 or a compatible license.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ### Required attribution
 
 CC BY-SA 4.0 requires attribution when OWASP material is shared or adapted. The OWASP repository README supplies citation metadata (author: OWASP GenAI Security Project; year: 2026; title: OWASP Top 10 for Large Language Model Applications; version: 2026; publisher: OWASP Foundation; version DOI: 10.5281/zenodo.22109015). The following attribution, built from that metadata, is used:
 
-> OWASP Top 10 for Large Language Model Applications, Version 2026, OWASP GenAI Security Project, OWASP Foundation, https://doi.org/10.5281/zenodo.22109015 (https://genai.owasp.org/llm-top-10/), Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+> OWASP Top 10 for Large Language Model Applications, Version 2026, OWASP GenAI Security Project, OWASP Foundation, https://doi.org/10.5281/zenodo.22109015 (https://genai.owasp.org/llm-top-10/), Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 The OWASP site carries the following trademark statement, quoted verbatim:
 
@@ -138,4 +138,4 @@ This mapping is versioned independently of the OWASP Top 10 for LLM Applications
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
